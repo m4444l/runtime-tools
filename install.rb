@@ -13,9 +13,9 @@ module RuntimeTools
   # Shared by CI and container builds; only Ruby standard libraries are needed.
   module Installer
     RELEASES = {
-      "mupdf" => { release: "mupdf-1.28.6-r1", binaries: %w[mutool], sha256: {
-        "amd64" => "1b0e843a93c24439831632988bbf208f2384980f5f90f651bdeed45636ae3fc3",
-        "arm64" => "33b984b9f43aef27a58329b435b2a8ac74baa49523edefe8f6e934604747d255"
+      "mupdf" => { release: "mupdf-1.28.7-r1", binaries: %w[mutool], sha256: {
+        "amd64" => "821658c2d96787e5d619be633270762d9958042d465e789836704af574cc12ac",
+        "arm64" => "a2696134b0e15328b0105068e5c426bf0bd6b47c8c3d717a09b86d57b74b4cc7"
       } },
       "ffmpeg" => { release: "ffmpeg-9.1-r1", binaries: %w[ffmpeg ffprobe], sha256: {
         "amd64" => "577f013b2bac9fa11450756ff0e1c294efd308fb6697edc587e8bc67392883d0",
