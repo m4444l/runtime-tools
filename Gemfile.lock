@@ -1,13 +1,13 @@
 GEM
   remote: https://rubygems.org/
   specs:
-    drb (2.2.3)
+    drb (2.3.0)
     minitest (6.1.0)
       drb (~> 2.0)
       prism (>= 1.5, < 3)
     minitest-mock (5.27.0)
-    prism (2.1.0)
-    prism (2.1.0-arm64-darwin)
+    prism (2.2.0)
+    prism (2.2.0-arm64-darwin)
     thor (1.5.0)
 
 PLATFORMS
@@ -20,15 +20,15 @@ DEPENDENCIES
   thor (~> 1.5)
 
 CHECKSUMS
-  drb (2.2.3) sha256=0b00d6fdb50995fe4a45dea13663493c841112e4068656854646f418fda13373
+  drb (2.3.0) sha256=f9565086a6f73af41499c3ccc051dc5211a8e085816eaae61802105cb42e6118
   minitest (6.1.0) sha256=ff373595aa8888631e8a5463986a76b3845346ae6d7fa46e139c1633d418076e
   minitest-mock (5.27.0) sha256=7040ed7185417a966920987eaa6eaf1be4ea1fc5b25bb03ff4703f98564a55b0
-  prism (2.1.0) sha256=1c0a7c6dea0e93183390fb123f007564dbe663198e2f86ad87204151147601f3
-  prism (2.1.0-arm64-darwin) sha256=2d0c2e3e011cfd89c041940907d3ff3def379d7b0f2ba158d1d42238e8ad8afc
+  prism (2.2.0) sha256=34e8bfae4d247e14d24e21b3db8486745d3e6683582d5103ceff6372f674d1c1
+  prism (2.2.0-arm64-darwin) sha256=df4b99c09e5e5289c7208ac32fd2fa0b92a86abc921a216993374f21c17696dd
   thor (1.5.0) sha256=e3a9e55fe857e44859ce104a84675ab6e8cd59c650a49106a05f55f136425e73
 
 RUBY VERSION
   ruby 4.0.10
 
 BUNDLED WITH
-  4.1.1
+  4.1.2
