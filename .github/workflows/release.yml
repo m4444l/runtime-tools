@@ -76,7 +76,7 @@ jobs:
         run: ruby bin/runtime-tools assemble "$TOOL" artifacts dist
         env:
           TOOL: ${{ inputs.tool }}
-      - uses: actions/attest-build-provenance@v3
+      - uses: actions/attest-build-provenance@v4
         with:
           subject-path: dist/*.tar.gz
       - name: Create draft without overwriting existing releases
